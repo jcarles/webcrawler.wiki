@@ -16,4 +16,4 @@ Aquesta activitat ha estat realitzada de manera individual per **Joan Carles Bad
 https://github.com/jcarles/webcrawler/blob/master/ufo.csv
 
 ## Estructura del dataset
-[Mostra del Dataset](https://github.com/jcarles/webcrawler/blob/master/nuforc.html)
+[Mostra del dataset](https://github.com/jcarles/webcrawler/blob/master/nuforc.pdf)
