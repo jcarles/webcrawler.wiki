@@ -20,12 +20,12 @@ https://github.com/jcarles/webcrawler/blob/master/ufo.csv
 
 El dataset està format per un recull històric d'observacions ufològiques dels Estats Units . Consta dels següents camps:
 
-Date/ Time: Data i hora en que es va produïr el fenòmen 
-City: Ciutat dels EEUU en que es va produïr
-State: Estat dels EEUU en que es circumscriu el fenòmen
-Shape: Categoria de forma que tenia el fenòmen, Pot tenir els següents valors: (Flash/Light/Triangle/Rectangle/Unknown/Other)
-Duration: Temps que va durar el fenòmen. (en minuts/segons, hores...)(caldria uniformitzar aquesta dada)
-Summary: Text descriptiu amb el testimoni del fenòmen.
-Posted: Data en que es va registrar a la base de dades.
+* Date/ Time: Data i hora en que es va produïr el fenòmen 
+* City: Ciutat dels EEUU en que es va produïr
+* State: Estat dels EEUU en que es circumscriu el fenòmen
+* Shape: Categoria de forma que tenia el fenòmen, Pot tenir els següents valors: (Flash/Light/Triangle/Rectangle/Unknown/Other)
+* Duration: Temps que va durar el fenòmen. (en minuts/segons, hores...)(caldria uniformitzar aquesta dada)
+* Summary: Text descriptiu amb el testimoni del fenòmen.
+* Posted: Data en que es va registrar a la base de dades.
 
-L'arxiu consta de 122.570 registres. 
+** L'arxiu consta de 122.570 registres. 
