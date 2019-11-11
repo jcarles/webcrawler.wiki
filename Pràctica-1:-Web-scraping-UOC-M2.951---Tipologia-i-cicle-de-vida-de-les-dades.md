@@ -1,3 +1,7 @@
+## Adreça del repositori de Github: 
+
+https://github.com/jcarles/webcrawler
+
 ## Descripció
 
 Aquesta pràctica s'ha realitzat sota el context de l'assignatura Tipologia i cicle de vida de les dades, del Màster en Ciència de Dades de la UOC. S'apliquen tècniques de web scraping per extreure dades mitjançant Python de la web nuforc.org i generar un dataset.
