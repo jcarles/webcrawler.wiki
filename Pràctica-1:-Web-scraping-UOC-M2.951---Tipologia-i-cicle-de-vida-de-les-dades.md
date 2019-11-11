@@ -51,4 +51,7 @@ Les dades es troben sota la llicència **Open Data Commons Open Database License
 * M'ha semblat la més adequada ja que les dades no les he generat jo si no que provenen d'una altra font a la qual com a mínim crec que s'ha de fer referència.
 
 
-
+Contribucions              Signa
+Recerca prèvia.            Joan Carles Badia
+Redacció de les respostes. Joan Carles Badia
+Desenvolupament Codi.      Joan Carles Badia
